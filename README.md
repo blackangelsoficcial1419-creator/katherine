@@ -6,7 +6,6 @@
     <title>Tulipanes para mi Kathe</title>
     
     <style>
-        /* AJUSTES GLOBALES Y CENTRADO FLEXBOX */
         body {
             margin: 0;
             padding: 0;
@@ -20,7 +19,6 @@
             font-family: sans-serif;
         }
 
-        /* CONTENEDOR DE TEXTO */
         .love-text-container {
             position: relative;
             z-index: 10; 
@@ -43,7 +41,6 @@
             animation: glow 2s ease-in-out infinite alternate;
         }
 
-        /* CONTENEDOR DE FLORES */
         .garden {
             position: relative;
             display: flex;
@@ -51,7 +48,6 @@
             margin-top: 20px; 
         }
 
-        /* Tallo */
         .stem {
             width: 6px;
             height: 180px;
@@ -63,7 +59,6 @@
             align-items: flex-end;
         }
 
-        /* Flor (tulipán) */
         .tulip {
             position: absolute;
             bottom: 170px;
@@ -77,7 +72,6 @@
             animation: bloom 4s ease-in-out infinite alternate;
         }
 
-        /* Hojas */
         .leaf {
             position: absolute;
             bottom: 40px;
@@ -100,7 +94,6 @@
             transform: rotate(30deg);
         }
 
-        /* Animaciones */
         @keyframes bloom {
             0% { transform: scale(0.95) translateY(0); }
             50% { transform: scale(1.05) translateY(-5px); }
